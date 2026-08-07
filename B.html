@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Surprise 🎉</title>
+  <link rel="stylesheet" href="N.css">
+</head>
+<body>
+
+<div id="startScreen">
+  <button id="giftBtn">🎁 Birthday Gift</button>
+</div>
+
+<div id="mainContent" class="hidden">
+
+  <h1 class="fadeIn">🎉 Happy Birthday! 🎂</h1>
+
+  <!-- Images -->
+  <div class="gallery fadeIn">
+    <img src="https://picsum.photos/200?1">
+    <img src="https://picsum.photos/200?2">
+    <img src="https://picsum.photos/200?3">
+    <img src="https://picsum.photos/200?4">
+  </div>
+
+  <!-- Tree -->
+  <div class="tree">
+    <div class="bubble" onclick="showWish('Stay happy always 💖')"> 😊</div>
+    <div class="bubble" onclick="showWish('Dream big & shine 🌟')"> 😊</div>
+    <div class="bubble" onclick="showWish('Success is coming ')"> 😊</div>
+    <div class="bubble" onclick="showWish('You are amazing 😎')"> 😊</div>
+    <div class="bubble" onclick="showWish('Keep smiling always 😊')"> 😊</div>
+    <div class="bubble" onclick="showWish('Best memories ahead ')"> 😊</div>
+  </div>
+
+  <p id="wishText"></p>
+
+  <!-- Party Question -->
+  <div id="partyBox" class="hidden">
+    <h2>Will you give me a party? 😏</h2>
+    <button id="yesBtn">Yes 😄</button>
+    <button id="noBtn">No  😊</button>
+  </div>
+
+</div>
+
+<!-- Sparkle container -->
+<div id="sparkles"></div>
+
+<script src="D.js"></script>
+</body>
+</html>
